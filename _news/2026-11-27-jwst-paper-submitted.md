@@ -13,4 +13,4 @@ inline: true
 related_posts: false
 ---
 
-Hyun Song, Junehyoung Jeon, Anthony Taylor and Volker Bromm, "Observing the First Supermassive Black Holes with JWST" has been submitted to ApJ ([arXiv:2611.39430](https://arxiv.org/abs/2611.39430)).
+Hyun Song, Junehyoung Jeon, Anthony Taylor and Volker Bromm, "Observing the First Supermassive Black Holes with JWST" has been submitted to ApJ. [arXiv:2611.39430](https://arxiv.org/abs/2611.39430)
