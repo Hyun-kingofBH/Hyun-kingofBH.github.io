@@ -54,9 +54,12 @@ cv:
           - "Selected coursework: General Relativity (A), Cosmology (A), Astrophysics (A)"
           - "Exchange semester followed by a summer research assistantship."
 
+    # NOTE (links in this file): a link is written in HTML as <a href='URL'>visible text</a>.
+    # Use single quotes inside the tag, because the whole value is already inside double quotes.
+    # target='_blank' opens the link in a new tab (rel='noopener' is the usual safety companion).
     "Selected Publications":
       - label: "Observing the First Supermassive Black Holes with JWST"
-        details: "<div class='mt-2 mb-4'><p>Song, H., Jeon, J., Taylor, A., &amp; Bromm, V.</p><p>Submitted to ApJ (2026).</p></div>"
+        details: "<div class='mt-2 mb-4'><p>Song, H., Jeon, J., Taylor, A., &amp; Bromm, V.</p><p>Submitted to ApJ (2026). <a href='https://arxiv.org/abs/2611.39430' target='_blank' rel='noopener'>arXiv:2611.39430</a></p></div>"
 
       - label: "Evolution of Massive Black Holes and the Formation of Multiple MBH Systems during Hierarchical Galaxy Assembly in the LUMINA Simulation"
         details: "<div class='mt-2 mb-4'><p>Song, H., Zier, O., Shen, X., Riu, R., et al.</p><p>In preparation.</p></div>"

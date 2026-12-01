@@ -6,10 +6,11 @@
 #           Do not use a future date: items dated in the future are not shown.
 #   inline  true  = the sentence below is shown directly in the list (a headline).
 #           false = the list shows "title" as a link to a separate page with the full text.
+# A link in the sentence is written in Markdown as [visible text](URL).
 layout: post
 date: 2026-11-27 09:00:00+0900
 inline: true
 related_posts: false
 ---
 
-Hyun Song, Junehyoung Jeon, Anthony Taylor and Volker Bromm, "Observing the First Supermassive Black Holes with JWST" has been submitted to ApJ.
+Hyun Song, Junehyoung Jeon, Anthony Taylor and Volker Bromm, "Observing the First Supermassive Black Holes with JWST" has been submitted to ApJ ([arXiv:2611.39430](https://arxiv.org/abs/2611.39430)).
