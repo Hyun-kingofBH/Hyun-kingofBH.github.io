@@ -49,7 +49,7 @@ I wrote the proposal independently and secured an approximately $2,000 research 
 
 - Integrates Hamiltonian equations for null geodesics in Schwarzschild and Kerr spacetimes.
 - Produces relativistic images of black holes and their surrounding Keplerian disks, not just photon trajectories.
-- Lets students vary the black hole spin, disk rotation direction, viewing inclination, and observer distance. With 8 CPU threads, it can generate 250 × 250 images in under 30 minutes.
+- Lets students vary the black hole spin, disk rotation direction, viewing inclination, and observer distance. With 8 CPU threads, it can generate 200 × 200 images in ~ 7 minutes.
 
 **To Achieve This**
 
