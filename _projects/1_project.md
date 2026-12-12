@@ -60,7 +60,7 @@ I wrote the proposal independently and secured an approximately $2,000 research 
 - At each disk intersection, I enforced the null condition $H=0$, rather than estimating the hit by interpolating between neighboring integration steps.
 - I wrote the code in C++ and used OpenMP for CPU parallelization.
 
-The code is here! [repository](https://github.com/Hyun-kingofBH/TheLordofthePhotonRings).
+The code is here! [repository](https://github.com/Hyun-kingofBH/the-Lord-of-the-Photon-Rings).
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-10 mt-3 mt-md-0">
