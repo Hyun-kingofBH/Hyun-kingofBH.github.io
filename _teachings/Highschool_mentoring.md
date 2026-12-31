@@ -29,18 +29,11 @@ I gave five online astronomy lectures of one hour each. The topics included spac
 
 **Research Project: Size and Orbit of an Exoplanet from Kepler Transit Data**
 
-Considering the students' interests and background, I guided a research project to derive physical quantities of an exoplanet, such as its size and orbit, from Kepler transit data. The target was Kepler-103 c.
+Considering the students' interests and background, I guided a research project to derive the size and orbit of an exoplanet (Kepler-103 c) from Kepler transit data.
 
 - I chose samples from the Kepler data where the transit is clearly observed, preprocessed them, and gave them to the students in a form they could work on in Excel.
 - The students derived the size of the exoplanet and the radius of its orbit from the duration of the dimming during a transit, the period of the transits, and the change in brightness.
 - The mentoring was supposed to be done on Zoom, but I also met the students in person and guided their research directly.
-
-The analysis is based on two ideas, which the students explained in their slides below.
-
-<!-- NOTE: $$ ... $$ writes a formula (LaTeX syntax). Inside a sentence it is shown inline. -->
-
-1. **Planet radius.** When the planet passes in front of the star, it blocks a part of the star. The decrease in brightness gives the ratio of the two areas, $$\pi r^2 / \pi R_s^2 = (L_o - L_f) / L_o$$, where $$r$$ is the planet radius and $$R_s$$ is the stellar radius.
-2. **Orbital radius.** Assuming a circular orbit that is much larger than the star, the ratio of the transit duration $$\tau$$ to the orbital period $$T$$ is the ratio of the stellar diameter to the circumference of the orbit, $$\tau : 2R_s = T : 2\pi x$$, where $$x$$ is the orbital radius.
 
 <div class="row">
   <div class="col-sm mt-3 mt-md-0">
@@ -51,10 +44,8 @@ The analysis is based on two ideas, which the students explained in their slides
   </div>
 </div>
 <div class="caption">
-  The students' slides on the method (in Korean). Left: planet radius. Right: orbital radius.
+  The students' slides on the method (in Korean). Left: the planet radius from the decrease in brightness. Right: the orbital radius from the transit duration and the period.
 </div>
-
-Each of the three students analyzed the same five transits and averaged the results. The planet radius they obtained agreed with the known value within about 8.5%. The orbital radius had a much larger error, and the students discussed its possible causes, such as reading the transit duration by eye and assuming an orbital inclination of 90°.
 
 <div class="row">
   <div class="col-sm mt-3 mt-md-0">
@@ -65,7 +56,7 @@ Each of the three students analyzed the same five transits and averaged the resu
   </div>
 </div>
 <div class="caption">
-  Left: the five transits and the students' measurements. Right: the students presenting this analysis.
+  Left: the five transits each student analyzed and their measurements. Right: the students presenting this analysis.
 </div>
 
 **Result**
