@@ -42,8 +42,7 @@ Since May 2026, I have been one of the two core members of the KAO Problem Lab.
 I served as a teaching assistant at two camps: the one week national team summer training camp in August and the three day final national team training camp in September.
 
 - I managed the schedule and took care of the students' daily life at the camps.
-- I wrote mock test problems and made the exam papers by combining past olympiad problems with my own problems.
-- I prepared, proctored, and graded 4 hour and 5 hour mock exams in theory, data analysis, and observation.
+- I wrote mock test problems and prepared, proctored, and graded 4 hour and 5 hour mock exams in theory, data analysis.
 - I gave solution lectures after the exams.
 
 <!-- NOTE: two photos side by side. Each "col-sm" takes half of the row; on a phone they stack vertically. -->
