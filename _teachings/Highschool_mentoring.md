@@ -7,6 +7,8 @@ description: "Mentor of three high school students in a mentoring program run by
 # The ORIGINAL photos and slide captures stay in _teachings/Highschool_mentoring/ (not used by the site).
 # The site uses smaller copies in assets/img/teachings/Highschool_mentoring/. In those copies the
 # students' names (name tags, name lines on slides and on the poster) are blurred.
+# The thumbnail is a wide crop of the stage photo (the four of us and the slide), chosen so that
+# the students' faces are not shown large on the card.
 img: assets/img/teachings/Highschool_mentoring/thumbnail.jpg
 importance: 3
 show_on_teaching: true
