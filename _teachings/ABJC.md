@@ -30,7 +30,11 @@ I have given >7 presentations (ongoing). For each paper, I gave a review of 1 to
 
 **Selected Slides**
 
-My favorite reviews are the ones on MBHB mergers (Kelley+ 2017), the first M87 image, and quasi-periodic eruptions (QPEs). If you are curious about how our presentations go, click a slide below. The full slides open as a PDF in a new tab. The slides include figures from the original papers and other references, and their sources are marked on the slides.
+<!-- NOTE: <strong> makes text bold and <u> underlines it. style="color: ..." changes the text color;
+     var(--global-theme-color) is the theme's accent color (the same color as links), so it fits
+     both the light and the dark mode. To use another color, write e.g. style="color: orange". -->
+
+My favorite reviews are the ones on MBHB mergers (Kelley+ 2017), the first M87 image, and quasi-periodic eruptions (QPEs). If you are curious about how our presentations go, <strong style="color: var(--global-theme-color)"><u>click a slide below</u></strong>. The full slides open as a PDF in a new tab. The slides include figures from the original papers and other references, and their sources are marked on the slides.
 
 <!-- NOTE: three slide previews in one row (they stack vertically on a phone).
      <a href="..."> ... </a> makes everything inside it a link, here the preview image.
