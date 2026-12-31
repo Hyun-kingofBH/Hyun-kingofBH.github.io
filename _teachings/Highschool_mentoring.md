@@ -14,7 +14,7 @@ importance: 3
 show_on_teaching: true
 ---
 
-In 2023 I joined a mentoring and social contribution program hosted by the Korean Mathematical Society and the Korean Astronomical Society. There are several astronomy olympiads (IOAA, IAO, APAO, etc.), and I was selected for the Korean national team for APAO in 2019. In this program, students who competed in an international olympiad or were selected for a national team each take a team of three high school students from relatively rural areas, mentor them, and lead a research project with them.
+In 2023 I joined a mentoring and social contribution program hosted by the Korean Mathematical Society and the Korean Astronomical Society. I served as a mentor as a former Korean national team member for APAO in 2019. In this program, mentors who competed in an international olympiad or were selected for a national team each take a team of three high school students from relatively rural areas, mentor them, and lead a research project with them.
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-10 mt-3 mt-md-0">
