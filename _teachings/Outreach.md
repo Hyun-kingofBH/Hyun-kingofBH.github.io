@@ -7,6 +7,7 @@ title: "Outreach"
 description: "Open observatory nights at Seoul National University and a mentoring talk at a high school."
 # The ORIGINAL photos stay in _teachings/Outreach/ (not used by the site).
 # The site uses smaller copies in assets/img/teachings/Outreach/.
+# The thumbnail is a square crop of the telescope photo.
 img: assets/img/teachings/Outreach/thumbnail.jpg
 importance: 4
 show_on_teaching: true
@@ -53,15 +54,14 @@ I have volunteered at two nights so far. My role is to:
     {% include figure.liquid loading="lazy" path="assets/img/teachings/Outreach/observatory_dome_visitors.jpg" alt="Visitors around the telescope inside the dome" class="img-fluid rounded z-depth-1" zoomable=true %}
   </div>
   <div class="col-sm-3 mt-3 mt-md-0">
-    {% include figure.liquid loading="lazy" path="assets/img/teachings/Outreach/observatory_eyepiece_cousin.jpg" alt="A visitor looking through the eyepiece of the telescope" class="img-fluid rounded z-depth-1" zoomable=true %}
+    {% include figure.liquid loading="lazy" path="assets/img/teachings/Outreach/observatory_eyepiece_1.jpg" alt="A visitor looking through the eyepiece of the telescope" class="img-fluid rounded z-depth-1" zoomable=true %}
   </div>
   <div class="col-sm-3 mt-3 mt-md-0">
-    {% include figure.liquid loading="lazy" path="assets/img/teachings/Outreach/observatory_eyepiece_uncle.jpg" alt="A visitor looking through the eyepiece of the telescope" class="img-fluid rounded z-depth-1" zoomable=true %}
+    {% include figure.liquid loading="lazy" path="assets/img/teachings/Outreach/observatory_eyepiece_2.jpg" alt="A visitor looking through the eyepiece of the telescope" class="img-fluid rounded z-depth-1" zoomable=true %}
   </div>
 </div>
 <div class="caption">
-  From left: the 1 m telescope under the open dome, visitors around the telescope during a session, and my cousin and my uncle, who came as visitors,
-  looking through the eyepiece.
+  From left: the 1 m telescope under the open dome, visitors around the telescope during a session, and visitors looking through the eyepiece.
 </div>
 
 ---
@@ -70,13 +70,16 @@ I have volunteered at two nights so far. My role is to:
 
 I gave a 1.5 hour mentoring talk on career exploration and my research at Seong Dong High School, as a mentor in the natural sciences (physics, astronomy, and mathematics).
 
+<!-- NOTE: _text_ (underscores around a word) makes italic text in Markdown. Here it marks a film title. -->
+
 - I shared the imposter syndrome I experienced in high school and right after entering university, and how I overcame it by taking time to seriously explore what I like and setting my own goals.
-- I introduced my current research on black hole ray tracing. I explained how the black hole image in Interstellar is obtained and how relativistic effects shape this image.
+- I introduced my current research on black hole ray tracing. I explained how the black hole image in _Interstellar_ is obtained and how relativistic effects shape this image.
 
 I gave the talk wearing a T-shirt printed with an image that I obtained with my own ray tracing code. The students asked many questions about this topic, and it was a lot of fun!
 
+<!-- NOTE: "col-sm-4" makes this photo a third of the row wide. Use col-sm-6 for a larger photo or col-sm-3 for a smaller one. -->
 <div class="row justify-content-sm-center">
-  <div class="col-sm-6 mt-3 mt-md-0">
+  <div class="col-sm-4 mt-3 mt-md-0">
     {% include figure.liquid loading="lazy" path="assets/img/teachings/Outreach/highschool_talk.jpg" alt="Giving the mentoring talk in a classroom" class="img-fluid rounded z-depth-1" zoomable=true %}
   </div>
 </div>
