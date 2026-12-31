@@ -250,6 +250,11 @@ exclude:
   - purgecss.config.js
   - README.md
   - readme_preview/
+  # NOTE: the folders inside _teachings/ (KAO_TA/, ABJC/, ...) keep ORIGINAL photos and PDFs.
+  # This line keeps them in the repository but does not copy them to the website, because the
+  # pages use the smaller copies in assets/img/teachings/. "*" means "any name", so this matches
+  # every file inside a subfolder of _teachings/ and does not match the .md pages next to them.
+  - "_teachings/*/*"
   - gems/
   - migrations/
   - vendor
